@@ -1,0 +1,6 @@
+{
+  "name": "Cinematic Movie Streaming Platform",
+  "description": "An ultra cinematic, immersive cyberpunk movie streaming landing page with glassmorphism UI, interactive movie carousels, and rich audio-visual elements.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
